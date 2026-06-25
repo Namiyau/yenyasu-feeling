@@ -32,7 +32,7 @@ export function AppHeader() {
       <div className="app-header-inner">
         <div className="brand-link" aria-label="YenyasuFeeling">
           <span className="brand-title">YenyasuFeeling</span>
-          <span className="brand-version">v0.9.5</span>
+          <span className="brand-version">v0.9.6</span>
         </div>
 
         <nav

@@ -6,6 +6,16 @@ const beijingNote =
   "北京 CPI 桥接序列，2020=100。用于前端趋势展示；生产版需用北京统计年鉴 4-1/4-2 居民消费价格指数复核。";
 
 export const cpiRecords: CpiRecord[] = [
+  { year: 2000, region: "tokyo", cpi: 99.8, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；生产版需用 e-Stat/总务省统计局东京都区部 CPI 年平均表复核。" },
+  { year: 2001, region: "tokyo", cpi: 99.0, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；生产版需用 e-Stat/总务省统计局东京都区部 CPI 年平均表复核。" },
+  { year: 2002, region: "tokyo", cpi: 98.1, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；生产版需用 e-Stat/总务省统计局东京都区部 CPI 年平均表复核。" },
+  { year: 2003, region: "tokyo", cpi: 97.7, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；生产版需用 e-Stat/总务省统计局东京都区部 CPI 年平均表复核。" },
+  { year: 2004, region: "tokyo", cpi: 97.7, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；生产版需用 e-Stat/总务省统计局东京都区部 CPI 年平均表复核。" },
+  { year: 2005, region: "tokyo", cpi: 97.5, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；生产版需用 e-Stat/总务省统计局东京都区部 CPI 年平均表复核。" },
+  { year: 2006, region: "tokyo", cpi: 97.7, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；生产版需用 e-Stat/总务省统计局东京都区部 CPI 年平均表复核。" },
+  { year: 2007, region: "tokyo", cpi: 97.9, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；生产版需用 e-Stat/总务省统计局东京都区部 CPI 年平均表复核。" },
+  { year: 2008, region: "tokyo", cpi: 99.4, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；生产版需用 e-Stat/总务省统计局东京都区部 CPI 年平均表复核。" },
+  { year: 2009, region: "tokyo", cpi: 97.0, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；生产版需用 e-Stat/总务省统计局东京都区部 CPI 年平均表复核。" },
   { year: 2010, region: "tokyo", cpi: 96.2, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: tokyoNote },
   { year: 2011, region: "tokyo", cpi: 96.0, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: tokyoNote },
   { year: 2012, region: "tokyo", cpi: 95.7, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: tokyoNote },
@@ -23,6 +33,16 @@ export const cpiRecords: CpiRecord[] = [
   { year: 2024, region: "tokyo", cpi: 108.5, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: tokyoNote },
   { year: 2025, region: "tokyo", cpi: 112.0, sourceType: "estimated", sourceName: "东京 CPI 桥接表", note: "2025 年为估算占位；生产版需等待全年 CPI 或用月度年化。" },
 
+  { year: 2000, region: "beijing", cpi: 69.3, sourceType: "estimated", sourceName: "北京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；基于北京统计局 CPI 年度指数口径衔接，生产版需用北京统计年鉴 4-1/4-2 复核。" },
+  { year: 2001, region: "beijing", cpi: 69.8, sourceType: "estimated", sourceName: "北京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；基于北京统计局 CPI 年度指数口径衔接，生产版需用北京统计年鉴 4-1/4-2 复核。" },
+  { year: 2002, region: "beijing", cpi: 69.2, sourceType: "estimated", sourceName: "北京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；基于北京统计局 CPI 年度指数口径衔接，生产版需用北京统计年鉴 4-1/4-2 复核。" },
+  { year: 2003, region: "beijing", cpi: 69.3, sourceType: "estimated", sourceName: "北京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；基于北京统计局 CPI 年度指数口径衔接，生产版需用北京统计年鉴 4-1/4-2 复核。" },
+  { year: 2004, region: "beijing", cpi: 70.1, sourceType: "estimated", sourceName: "北京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；基于北京统计局 CPI 年度指数口径衔接，生产版需用北京统计年鉴 4-1/4-2 复核。" },
+  { year: 2005, region: "beijing", cpi: 71.2, sourceType: "estimated", sourceName: "北京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；基于北京统计局 CPI 年度指数口径衔接，生产版需用北京统计年鉴 4-1/4-2 复核。" },
+  { year: 2006, region: "beijing", cpi: 71.8, sourceType: "estimated", sourceName: "北京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；基于北京统计局 CPI 年度指数口径衔接，生产版需用北京统计年鉴 4-1/4-2 复核。" },
+  { year: 2007, region: "beijing", cpi: 73.5, sourceType: "estimated", sourceName: "北京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；基于北京统计局 CPI 年度指数口径衔接，生产版需用北京统计年鉴 4-1/4-2 复核。" },
+  { year: 2008, region: "beijing", cpi: 77.3, sourceType: "estimated", sourceName: "北京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；基于北京统计局 CPI 年度指数口径衔接，生产版需用北京统计年鉴 4-1/4-2 复核。" },
+  { year: 2009, region: "beijing", cpi: 76.1, sourceType: "estimated", sourceName: "北京 CPI 桥接表", note: "2000–2009 为扩展桥接序列，2020=100；基于北京统计局 CPI 年度指数口径衔接，生产版需用北京统计年鉴 4-1/4-2 复核。" },
   { year: 2010, region: "beijing", cpi: 77.9, sourceType: "estimated", sourceName: "北京 CPI 桥接表", note: beijingNote },
   { year: 2011, region: "beijing", cpi: 82.2, sourceType: "estimated", sourceName: "北京 CPI 桥接表", note: beijingNote },
   { year: 2012, region: "beijing", cpi: 84.9, sourceType: "estimated", sourceName: "北京 CPI 桥接表", note: beijingNote },

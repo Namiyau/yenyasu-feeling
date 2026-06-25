@@ -1,6 +1,16 @@
 import type { FxRateRecord } from "../types";
 
 export const fxRates: FxRateRecord[] = [
+  { year: 2000, jpyToCny: 0.076819, sourceType: "actual", sourceName: "World Bank official exchange rate", sourceUrl: "https://data.worldbank.org/indicator/PA.NUS.FCRF", note: "由世界银行/IMF IFS 年均官方汇率换算：CNY/USD ÷ JPY/USD；1日元=0.076819元人民币。" },
+  { year: 2001, jpyToCny: 0.068108, sourceType: "actual", sourceName: "World Bank official exchange rate", sourceUrl: "https://data.worldbank.org/indicator/PA.NUS.FCRF", note: "由世界银行/IMF IFS 年均官方汇率换算：CNY/USD ÷ JPY/USD；1日元=0.068108元人民币。" },
+  { year: 2002, jpyToCny: 0.066011, sourceType: "actual", sourceName: "World Bank official exchange rate", sourceUrl: "https://data.worldbank.org/indicator/PA.NUS.FCRF", note: "由世界银行/IMF IFS 年均官方汇率换算：CNY/USD ÷ JPY/USD；1日元=0.066011元人民币。" },
+  { year: 2003, jpyToCny: 0.071395, sourceType: "actual", sourceName: "World Bank official exchange rate", sourceUrl: "https://data.worldbank.org/indicator/PA.NUS.FCRF", note: "由世界银行/IMF IFS 年均官方汇率换算：CNY/USD ÷ JPY/USD；1日元=0.071395元人民币。" },
+  { year: 2004, jpyToCny: 0.076500, sourceType: "actual", sourceName: "World Bank official exchange rate", sourceUrl: "https://data.worldbank.org/indicator/PA.NUS.FCRF", note: "由世界银行/IMF IFS 年均官方汇率换算：CNY/USD ÷ JPY/USD；1日元=0.076500元人民币。" },
+  { year: 2005, jpyToCny: 0.074346, sourceType: "actual", sourceName: "World Bank official exchange rate", sourceUrl: "https://data.worldbank.org/indicator/PA.NUS.FCRF", note: "由世界银行/IMF IFS 年均官方汇率换算：CNY/USD ÷ JPY/USD；1日元=0.074346元人民币。" },
+  { year: 2006, jpyToCny: 0.068559, sourceType: "actual", sourceName: "World Bank official exchange rate", sourceUrl: "https://data.worldbank.org/indicator/PA.NUS.FCRF", note: "由世界银行/IMF IFS 年均官方汇率换算：CNY/USD ÷ JPY/USD；1日元=0.068559元人民币。" },
+  { year: 2007, jpyToCny: 0.064605, sourceType: "actual", sourceName: "World Bank official exchange rate", sourceUrl: "https://data.worldbank.org/indicator/PA.NUS.FCRF", note: "由世界银行/IMF IFS 年均官方汇率换算：CNY/USD ÷ JPY/USD；1日元=0.064605元人民币。" },
+  { year: 2008, jpyToCny: 0.067229, sourceType: "actual", sourceName: "World Bank official exchange rate", sourceUrl: "https://data.worldbank.org/indicator/PA.NUS.FCRF", note: "由世界银行/IMF IFS 年均官方汇率换算：CNY/USD ÷ JPY/USD；1日元=0.067229元人民币。" },
+  { year: 2009, jpyToCny: 0.073004, sourceType: "actual", sourceName: "World Bank official exchange rate", sourceUrl: "https://data.worldbank.org/indicator/PA.NUS.FCRF", note: "由世界银行/IMF IFS 年均官方汇率换算：CNY/USD ÷ JPY/USD；1日元=0.073004元人民币。" },
   { year: 2010, jpyToCny: 0.077279, sourceType: "actual", sourceName: "人民币汇率年平均价公开表", sourceUrl: "https://zh.wikipedia.org/wiki/%E4%BA%BA%E6%B0%91%E5%B9%A3%E5%8C%AF%E7%8E%87", note: "100日元=7.7279元人民币；100日元兑人民币年平均价；建议生产版以SAFE/CFETS导出表复核。" },
   { year: 2011, jpyToCny: 0.081050, sourceType: "actual", sourceName: "人民币汇率年平均价公开表", sourceUrl: "https://zh.wikipedia.org/wiki/%E4%BA%BA%E6%B0%91%E5%B9%A3%E5%8C%AF%E7%8E%87", note: "100日元=8.1050元人民币；100日元兑人民币年平均价；建议生产版以SAFE/CFETS导出表复核。" },
   { year: 2012, jpyToCny: 0.079037, sourceType: "actual", sourceName: "人民币汇率年平均价公开表", sourceUrl: "https://zh.wikipedia.org/wiki/%E4%BA%BA%E6%B0%91%E5%B9%A3%E5%8C%AF%E7%8E%87", note: "100日元=7.9037元人民币；100日元兑人民币年平均价；建议生产版以SAFE/CFETS导出表复核。" },

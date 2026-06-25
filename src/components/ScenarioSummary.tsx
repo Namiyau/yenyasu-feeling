@@ -30,7 +30,7 @@ export function ScenarioSummary({
               : `工资口径：年涨薪 ${(scenario.annualRaiseRate ?? 0).toFixed(1)}%`}
           </p>
         </div>
-        <span className="scenario-tag">v0.9.5</span>
+        <span className="scenario-tag">v0.9.6</span>
       </div>
 
       <div className="scenario-grid two-column">

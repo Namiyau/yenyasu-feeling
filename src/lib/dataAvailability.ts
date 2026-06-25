@@ -1,5 +1,4 @@
 import { tokyoWages } from "../data/tokyoWages";
-import { beijingWages } from "../data/beijingWages";
 import { fxRates } from "../data/fxRates";
 import { cpiRecords } from "../data/cpi";
 import { taxProfiles } from "../data/taxProfiles";
@@ -17,17 +16,11 @@ export function getAvailableYears() {
   const tokyoYears = uniqueSortedYears(
     tokyoWages.filter((item) => item.industry === "all").map((item) => item.year)
   );
-  const beijingYears = uniqueSortedYears(
-    beijingWages.filter((item) => item.industry === "all").map((item) => item.year)
-  );
   const fxYears = uniqueSortedYears(fxRates.map((item) => item.year));
   const cpiYears = uniqueSortedYears(cpiRecords.map((item) => item.year));
   const taxYears = uniqueSortedYears(taxProfiles.map((item) => item.year));
 
-  return intersect(
-    intersect(intersect(tokyoYears, beijingYears), intersect(fxYears, cpiYears)),
-    taxYears
-  );
+  return intersect(intersect(tokyoYears, fxYears), intersect(cpiYears, taxYears));
 }
 
 export function hasCompleteDataForScenario(startYear: number, endYear: number) {
@@ -38,12 +31,6 @@ export function hasCompleteDataForScenario(startYear: number, endYear: number) {
     (item) => item.year === endYear && item.industry === "all"
   );
 
-  const hasBeijingStart = beijingWages.some(
-    (item) => item.year === startYear && item.industry === "all"
-  );
-  const hasBeijingEnd = beijingWages.some(
-    (item) => item.year === endYear && item.industry === "all"
-  );
 
   const hasStartFx = fxRates.some((item) => item.year === startYear);
   const hasEndFx = fxRates.some((item) => item.year === endYear);
@@ -67,18 +54,10 @@ export function hasCompleteDataForScenario(startYear: number, endYear: number) {
   const hasEndTokyoTax = taxProfiles.some(
     (item) => item.year === endYear && item.region === "tokyo"
   );
-  const hasStartBeijingTax = taxProfiles.some(
-    (item) => item.year === startYear && item.region === "beijing"
-  );
-  const hasEndBeijingTax = taxProfiles.some(
-    (item) => item.year === endYear && item.region === "beijing"
-  );
 
   return (
     hasTokyoStart &&
     hasTokyoEnd &&
-    hasBeijingStart &&
-    hasBeijingEnd &&
     hasStartFx &&
     hasEndFx &&
     hasTokyoStartCpi &&
@@ -86,8 +65,6 @@ export function hasCompleteDataForScenario(startYear: number, endYear: number) {
     hasBeijingStartCpi &&
     hasBeijingEndCpi &&
     hasStartTokyoTax &&
-    hasEndTokyoTax &&
-    hasStartBeijingTax &&
-    hasEndBeijingTax
+    hasEndTokyoTax
   );
 }

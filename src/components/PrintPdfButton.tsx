@@ -1,6 +1,6 @@
 import { useLanguage } from "../i18n/useLanguage";
 
-const VERSION = "v0.9.5";
+const VERSION = "v0.9.6";
 
 export function PrintPdfMeta() {
   const { language } = useLanguage();
